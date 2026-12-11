@@ -36,6 +36,7 @@ My solutions to LeetCode problems, written in Python.
 | 2256 | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | Medium |
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard 
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium |
+| 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/Subsequence-After-One-Replacement/) | Medium |
 ## Folder structure
 
 ```
