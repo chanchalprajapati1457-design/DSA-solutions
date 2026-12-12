@@ -37,6 +37,7 @@ My solutions to LeetCode problems, written in Python.
 | 2301 | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | Hard 
 | 2295 | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | Medium |
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/Subsequence-After-One-Replacement/) | Medium |
+| 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Folder structure
 
 ```
