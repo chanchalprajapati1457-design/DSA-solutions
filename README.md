@@ -39,6 +39,7 @@ My solutions to LeetCode problems, written in Python.
 | 3983 | [Subsequence After One Replacement](https://leetcode.com/problems/Subsequence-After-One-Replacement/) | Medium |
 | 3732 | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy |
+| 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard |
 ## Folder structure
 
 ```
