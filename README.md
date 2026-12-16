@@ -41,6 +41,7 @@ My solutions to LeetCode problems, written in Python.
 | 1844 | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | Easy |
 | 2088 | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | Hard |
 | 1992 | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | Medium |
+| 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) | Medium |
 ## Folder structure
 
 ```
