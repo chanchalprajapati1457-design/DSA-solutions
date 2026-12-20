@@ -44,6 +44,7 @@ My solutions to LeetCode problems, written in Python.
 | 3738 | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) | Medium |
 | 3872 | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/) | Medium |
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium |
 ## Folder structure
 
 ```
