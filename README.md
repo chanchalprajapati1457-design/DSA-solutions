@@ -46,6 +46,7 @@ My solutions to LeetCode problems, written in Python.
 | 3500 | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | 2104 | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | Medium |
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
+| 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/Minimum-Deletions-for-At-Most-K-Distinct-Characters/) | Easy |
 ## Folder structure
 
 ```
