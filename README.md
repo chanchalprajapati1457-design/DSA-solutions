@@ -48,6 +48,7 @@ My solutions to LeetCode problems, written in Python.
 | 2060 | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | 3545 | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/Minimum-Deletions-for-At-Most-K-Distinct-Characters/) | Easy |
 | 319  | [Bulb Switcher](https://leetcode.com/problems/Bulb-Switcher/) | Medium |
+| 672  | [Bulb Switcher II](https://leetcode.com/problems/Bulb-SwitcherII/) | Medium |
 ## Folder structure
 
 ```
